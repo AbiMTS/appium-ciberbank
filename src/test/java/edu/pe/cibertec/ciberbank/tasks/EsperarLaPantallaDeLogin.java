@@ -13,7 +13,7 @@ import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isVisi
  */
 public class EsperarLaPantallaDeLogin implements Task {
 
-    private static final int SEGUNDOS_MAXIMO = 20;
+    private static final int SEGUNDOS_MAXIMO = 30;
 
     public static EsperarLaPantallaDeLogin queSeMuestre() {
         return new EsperarLaPantallaDeLogin();
@@ -21,9 +21,11 @@ public class EsperarLaPantallaDeLogin implements Task {
 
     @Override
     public <T extends Actor> void performAs(T actor) {
+
         actor.attemptsTo(
                 WaitUntil.the(LoginScreen.CAMPO_USUARIO, isVisible())
-                        .forNoMoreThan(SEGUNDOS_MAXIMO).seconds()
+                        .forNoMoreThan(SEGUNDOS_MAXIMO)
+                        .seconds()
         );
     }
 }

@@ -12,14 +12,22 @@ public class DashboardScreen {
     }
 
     public static final Target SALUDO =
-            Target.the("saludo de bienvenida").located(By.id(PAQUETE + "lbl_bienvenida"));
+            Target.the("saludo de bienvenida")
+                    .located(By.id(PAQUETE + "lbl_bienvenida"));
 
     public static final Target SALDO_PRINCIPAL =
-            Target.the("saldo de la cuenta principal").located(By.id(PAQUETE + "lbl_saldo_principal"));
+            Target.the("saldo de la cuenta principal")
+                    .located(By.id(PAQUETE + "lbl_saldo_principal"));
 
     public static final Target CUENTA_PRINCIPAL =
-            Target.the("cuenta principal").located(By.id(PAQUETE + "lbl_cuenta_principal"));
+            Target.the("cuenta principal")
+                    .located(By.id(PAQUETE + "lbl_cuenta_principal"));
 
     public static final Target BOTON_MENU =
-            Target.the("botón del menú lateral").located(By.id(PAQUETE + "btn_menu"));
+            Target.the("botón del menú lateral")
+                    .located(By.id(PAQUETE + "btn_menu"));
+
+    public static final Target BOTON_TRANSFERIR =
+            Target.the("botón Transferir")
+                    .located(By.id(PAQUETE + "btn_transferir"));
 }
